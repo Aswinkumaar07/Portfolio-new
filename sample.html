@@ -1,0 +1,165 @@
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #1B1F13;
+    color: #E6E1C5;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #E6E1C5;
+}
+
+.logo span {
+    color: #C2B280;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #E6E1C5;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #C2B280;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 8%;
+    max-width: 800px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    color: #E6E1C5;
+}
+
+.hero-content h1 span {
+    color: #C2B280;
+}
+
+.hero-content h2 {
+    font-size: 24px;
+    font-weight: 500;
+    color: #A9A284;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #D1CCA4;
+    margin-bottom: 35px;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    padding: 12px 26px;
+    border-radius: 6px;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.secondary {
+    border: 2px solid #C2B280;
+    color: #C2B280;
+    background: transparent;
+}
+
+.secondary:hover {
+    background: #C2B280;
+    color: #1B1F13;
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 36px;
+    }
+    .hero-content h2 {
+        font-size: 20px;
+    }
+    .nav-links {
+        display: none;
+    }
+}
+</style>
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aswinkumaar SR | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <nav class="navbar">
+        <h2 class="logo">Aswin</h2>
+        <ul class="nav-links">
+            <li><a href="file:///C:/Users/Aswin/Desktop/portfolio/sample.html">Home</a></li>
+            <li><a href="file:///C:/Users/Aswin/Desktop/portfolio/Page%202.html">About</a></li>
+            <li><a href="file:///C:/Users/Aswin/Desktop/portfolio/page%203.html">Skill</a></li>
+            <li><a href="file:///C:/Users/Aswin/Desktop/portfolio/page%204.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero-content">
+        <h1>Hello, I'm <span>Aswinkumaar SR</span></h1>
+        <h2>Computer Science Engineering Undergraduate</h2>
+        <p>
+            Focused on Web Development, AR/VR, and Real-Time Applications.
+        </p>
+
+        <div class="buttons">
+            
+            <a href="resume.pdf" class="btn secondary">Download Resume</a>
+        </div>
+    </div>
+</header>
+
+</body>
+</html>

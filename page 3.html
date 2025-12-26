@@ -1,0 +1,65 @@
+<html> 
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background: #1B1F13;
+        color: #E6E1C5;
+        font-family: "Segoe UI", sans-serif;
+        padding: 25px 8%;
+    }
+
+    .Skill {
+        margin-top: 50px;
+        font-size: 50px;
+        font-weight: bold;
+        color: #C2B280;
+        margin-bottom: 30px;
+    }
+
+    ul {
+        list-style: none; /* Removing default dots to use custom ones */
+    }
+
+    .font {
+        font-size: 25px;
+        margin-bottom: 15px;
+        color: #D1CCA4;
+        display: flex;
+        align-items: center;
+    }
+
+    /* Custom Bullet Points */
+    .font::before {
+        content: "•";
+        color: #C2B280;
+        font-weight: bold;
+        display: inline-block; 
+        width: 1em;
+        margin-left: -1em;
+    }
+
+    /* Optional: Hover effect to make it interactive */
+    .font:hover {
+        color: #C2B280;
+        transform: translateX(10px);
+        transition: all 0.3s ease;
+    }
+</style> 
+
+<body> 
+    <h1 class="Skill">Skills</h1>
+    <ul>
+        <li class="font">C - Intermediate (loops, arrays, basic problem solving)</li> 
+        <li class="font">Python - Basic (syntax, basic logic)</li> 
+        <li class="font">Java - Basic</li> 
+        <li class="font">UI/UX - Intermediate</li> 
+        <li class="font">Problem Solving</li> 
+        <li class="font">SQL - Intermediate</li>
+    </ul>
+</body>
+</html>

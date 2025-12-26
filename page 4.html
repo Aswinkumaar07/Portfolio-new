@@ -1,0 +1,65 @@
+<html> 
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background: #1B1F13;
+        color: #E6E1C5;
+        font-family: "Segoe UI", sans-serif;
+        padding: 25px 8%;
+    }
+
+    .Contact {
+        margin-top: 50px;
+        font-size: 50px;
+        font-weight: bold;
+        color: #C2B280;
+        margin-bottom: 30px;
+    }
+
+    ul {
+        list-style: none;
+    }
+
+    .font {
+        font-size: 25px;
+        margin-bottom: 20px;
+        color: #D1CCA4;
+        display: flex;
+        align-items: center;
+    }
+
+    .font::before {
+        content: "•";
+        color: #C2B280;
+        font-weight: bold;
+        display: inline-block; 
+        width: 1em;
+        margin-left: -1em;
+    }
+
+    /* Styling for links to make them clickable but match the theme */
+    .font a {
+        color: #D1CCA4;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+
+    .font a:hover {
+        color: #C2B280;
+    }
+</style> 
+
+<body> 
+    <h1 class="Contact">Contact</h1>
+    <ul>
+        <li class="font">Phone: 9345422542</li> 
+        <li class="font">Email: <a href="mailto:aswinkumaarsr.cs24@bitsathy.ac.in">aswinkumaarsr.cs24@bitsathy.ac.in</a></li> 
+        <li class="font">LinkedIn: <a href="https://linkedin.com/in/aswinkumaar-sr-272865354" target="_blank">linkedin.com/in/aswinkumaar-sr-272865354</a></li> 
+    </ul>
+</body>
+</html>
